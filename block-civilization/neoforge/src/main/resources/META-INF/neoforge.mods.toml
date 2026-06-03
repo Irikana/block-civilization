@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[${neoforge_loader_version},)"
+license = "CC BY-NC-SA 4.0"
+issueTrackerURL = ""
+
+[[mods]]
+modId = "${mod_id}"
+version = "${version}"
+displayName = "${mod_name}"
+authors = "Hua1286"
+description = '''
+Block Civilization - A Minecraft mod based on the Block Civilization universe.
+Explore the world, level up your Minesia, discover new biomes, and experience a whole new adventure!
+'''
+
+[[mixins]]
+config = "block_civilization.mixins.json"
+
+[[accessTransformers]]
+file = "META-INF/accesstransformer.cfg"
+
+[[dependencies.block_civilization]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoforge_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.block_civilization]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version}]"
+ordering = "NONE"
+side = "BOTH"

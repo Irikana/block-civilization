@@ -1,0 +1,19 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.blockcivilization.neoforge.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "refmap": "block_civilization.refmap.json",
+    "mixins": [
+        "LivingEntityMixin",
+        "PlayerMixin",
+        "ServerPlayerDataMixin"
+    ],
+    "client": [
+        "ItemInHandRendererMixin",
+        "TitleScreenMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

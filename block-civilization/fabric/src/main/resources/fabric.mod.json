@@ -1,0 +1,27 @@
+{
+    "schemaVersion": 1,
+    "id": "block_civilization",
+    "version": "1.0.0",
+    "name": "Block Civilization",
+    "description": "A Minecraft mod based on the Block Civilization universe. Explore the world, level up your Minesia, discover new biomes, and experience a whole new adventure!",
+    "authors": ["Hua1286"],
+    "contact": {},
+    "license": "CC BY-NC-SA 4.0",
+    "environment": "*",
+    "accessWidener": "block_civilization.classtweaker",
+    "entrypoints": {
+        "main": [
+            "com.blockcivilization.fabric.BlockCivilizationFabric"
+        ],
+        "client": [
+            "com.blockcivilization.fabric.client.BlockCivilizationFabricClient"
+        ]
+    },
+    "mixins": [
+        "block_civilization.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.18.4",
+        "minecraft": "26.1"
+    }
+}

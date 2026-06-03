@@ -1,0 +1,5 @@
+# Block Civilization World Templates Index
+# Add template names here, one per line
+# Each template needs a corresponding directory with level.dat and an index.txt
+# Example:
+# my_city

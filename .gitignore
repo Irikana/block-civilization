@@ -1,0 +1,53 @@
+# Gradle
+.gradle/
+build/
+out/
+**/build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+.trae/
+.codebuddy/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Minecraft
+run/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local
+local.properties
+
+# Local Gradle installations
+gradle-9.0/
+gradle-9.4.1/
+gradle-9.0-bin.zip
+gradle-9.4.1-bin.zip
+
+# Crash logs
+fabric_crash/
+fabric_crash2/
+neoforge_crash/
+neoforge_crash2/
+
+# Decompiled Minecraft source (root level)
+/net/
+
+# Build artifacts
+*.jar
+*.class
+
+# Bin output
+**/bin/

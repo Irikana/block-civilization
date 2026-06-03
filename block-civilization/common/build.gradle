@@ -1,0 +1,15 @@
+plugins {
+    id 'java'
+    id 'net.fabricmc.fabric-loom' version '1.16.1'
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+}
+
+java {
+    withSourcesJar()
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(project.java_version)
+    }
+}
